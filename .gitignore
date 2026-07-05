@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+torch-env/
+data/original/
+data/videobadminton/
+data/student/
+*.pth
+*.ckpt

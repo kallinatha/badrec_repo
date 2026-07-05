@@ -1,0 +1,2 @@
+arch,size,frames,acc_mean,acc_std,f1_mean
+r3d_18,224,32,0.9087,0.0074,0.9024

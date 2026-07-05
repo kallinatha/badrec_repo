@@ -1,0 +1,5 @@
+augment,acc_mean,acc_std
+none,0.7242,0.0312
+hflip,0.7143,0.0243
+jitter,0.6984,0.0171
+color,0.6964,0.0146

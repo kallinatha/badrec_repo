@@ -1,0 +1,5 @@
+config,acc_mean,acc_std
+r3d_18_hifi,0.8869,0.0486
+r2plus1d_18_hifi,0.8964,0.0144
+ensemble_hifi,0.9095,0.0148
+r3d_18_hifi_TTA,0.877,0.0436

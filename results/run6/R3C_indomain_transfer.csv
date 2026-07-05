@@ -1,0 +1,3 @@
+head,acc_mean,acc_std,f1_mean
+scratch,0.7048,0.0139,0.6893
+vbtransfer,0.7095,0.0208,0.6929

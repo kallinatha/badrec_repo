@@ -1,0 +1,7 @@
+variant,p_value_vs_gru,better,worse
+hybrid,0.0374,79,54
+bigru,0.3593,66,78
+bigru_tsm,0.2417,79,64
+attn,0.9452,107,105
+multishift,0.2981,73,60
+gatedshift,0.0082,95,61

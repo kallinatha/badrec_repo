@@ -1,0 +1,3 @@
+config,acc_mean,acc_std
+r3d_base,0.8234,0.0101
+r3d_TTA,0.8353,0.0122

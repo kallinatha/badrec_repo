@@ -1,0 +1,3 @@
+variant,acc_mean,acc_std,f1_mean
+r3d_kinetics,0.8234,0.0101,0.8147
+r3d_vbtransfer,0.8155,0.0257,0.8035

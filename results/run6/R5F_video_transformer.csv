@@ -1,0 +1,2 @@
+arch,acc_mean,acc_std,f1_mean,params
+mvit_v2_s,0.8373,0.0122,0.8312,34234758

@@ -1,0 +1,7 @@
+dataset,head,acc_mean,acc_std,f1_mean,n_clips,n_classes,params
+videobadminton,cnn,0.7576,0.007,0.6755,7822,18,11185746
+videobadminton,gru,0.7802,0.0118,0.7064,7822,18,11772498
+videobadminton,hybrid,0.7864,0.0078,0.7133,7822,18,11772498
+student,cnn,0.696,0.0137,0.6542,451,4,11178564
+student,gru,0.7473,0.0237,0.6984,451,4,11768900
+student,hybrid,0.7656,0.0207,0.7302,451,4,11768900

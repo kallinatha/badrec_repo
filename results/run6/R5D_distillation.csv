@@ -1,0 +1,3 @@
+config,acc_mean,acc_std,f1_mean,params
+gru_scratch,0.7103,0.0028,0.6931,11769414
+gru_distilled,0.7341,0.0249,0.7239,11769414

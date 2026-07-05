@@ -1,0 +1,7 @@
+class,precision,recall,f1,support
+backhand_drive,0.872,0.745,0.804,110
+backhand_net_shot,0.916,0.959,0.937,170
+forehand_clear,0.882,1.0,0.938,120
+forehand_drive,0.858,0.794,0.825,160
+forehand_lift,0.948,0.931,0.939,175
+forehand_net_shot,0.804,0.857,0.829,105
