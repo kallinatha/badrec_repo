@@ -179,14 +179,16 @@ Kallinatha, H. D., & Lingadevaru, P. (2026). A temporal-attention spatiotemporal
 
 
 
-```bibtex
-@article{KallinathaBadRec2026,
-  author  = {Kallinatha, H. D. and Lingadevaru, Purushottama},
-  title   = {A temporal-attention spatiotemporal network for fine-grained
-             badminton stroke recognition, with a parameter-efficient
-             distilled variant},
+```@article{Kallinatha15072026,
+  author = {Kallinatha, H. D. and Lingadevaru, Purushottama},
+  title = {A temporal-attention spatiotemporal network for fine-grained badminton stroke recognition, with a parameter-efficient distilled variant},
   journal = {International Journal of Computers and Applications},
-  year    = {2026},
-  note    = {Manuscript 263524745}
+  volume = {0},
+  number = {0},
+  pages = {1--14},
+  year = {2026},
+  publisher = {Taylor \& Francis},
+  doi = {10.1080/1206212X.2026.2702396},
+  url = {https://doi.org/10.1080/1206212X.2026.2702396}
 }
 ```
