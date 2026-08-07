@@ -78,8 +78,7 @@ bash prepare_data.sh              # downloads & extracts datasets into data/
 #   data/second/...                          (4-class, github.com/rishabh8904/badminton)
 ```
 
-VideoBadminton (Zhi et al., 2024) must be obtained from its own release; the
-student set is institution-internal. Cross-dataset experiments are optional.
+VideoBadminton (Zhi et al., 2024) must be obtained from its own release; Cross-dataset experiments are optional.
 
 ---
 
