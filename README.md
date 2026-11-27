@@ -173,8 +173,11 @@ LICENSE
 ---
 
 ## 8. Citation
+Please cite the following paper if you use code or the paper:
 
-Kallinatha, H. D., & Lingadevaru, P. (2026). A temporal-attention spatiotemporal network for fine-grained badminton stroke recognition, with a parameter-efficient distilled variant. International Journal of Computers and Applications, 1–14. https://doi.org/10.1080/1206212X.2026.2702396
+
+Kallinatha, H. D., & Lingadevaru, P. (2026). A temporal-attention spatiotemporal network for fine-grained badminton stroke recognition, with a parameter-efficient distilled variant. International Journal of Computers and Applications, 48(7), 601–614. https://doi.org/10.1080/1206212X.2026.2702396
+
 
 
 
