@@ -2,7 +2,7 @@
 
 This repository accompanies the manuscript *"A temporal-attention spatiotemporal
 network for fine-grained badminton stroke recognition, with a parameter-efficient
-distilled variant"* (Kallinatha H. D. and Purushottama Lingadevaru), submitted to
+distilled variant"* (Kallinatha H. D. and Purushottama Lingadevaru), published in
 the *International Journal of Computers and Applications* (Taylor & Francis).
 
 It contains the full experiment engine, the SLURM job scripts, every result CSV,
